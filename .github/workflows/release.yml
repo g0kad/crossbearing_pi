@@ -123,7 +123,7 @@ jobs:
 
   macos:
     name: macos universal
-    runs-on: macos-14
+    runs-on: macos-15
     env:
       OCPN_TARGET: macos
       CMAKE_BUILD_PARALLEL_LEVEL: 2
